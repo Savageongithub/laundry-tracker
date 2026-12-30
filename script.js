@@ -1,5 +1,5 @@
-const SUPABASE_URL = "https://dcifdjffnyiwxhemiuvr.supabase.co";
-const SUPABASE_KEY = "sb_publishable_f6q63fhiKXjCnbd9U82pFg_yf2usJbj";
+const SUPABASE_URL = "https://upfmzdhfxdcdeosxqezf.supabase.co";
+const SUPABASE_KEY = "sb_publishable_QjXgWgz9R0Xa0k1PGUkJ1Q_0olFdVcz";
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const prices = { shirts: 5, trousers: 7, bedsheets: 12 };
