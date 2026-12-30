@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreshFold Laundry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FreshFold Laundry</h1>
+    <p>Drop off your clothes and check online when they are ready.</p>
+    <nav>
+      <a href="#order">Place order</a>
+      <a href="#track">Track order</a>
+      <a href="#staff">Staff</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="order">
+      <h2>Place an order</h2>
+      <form id="orderForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" maxlength="50" autocomplete="name">
+
+        <label for="phone">Phone number (10 digits)</label>
+        <input id="phone" type="tel" maxlength="10" autocomplete="tel">
+
+        <label for="shirts">Shirts and tops (GH₵5 each)</label>
+        <input id="shirts" type="number" min="0" max="50" value="0">
+
+        <label for="trousers">Trousers and skirts (GH₵7 each)</label>
+        <input id="trousers" type="number" min="0" max="50" value="0">
+
+        <label for="bedsheets">Bedsheets (GH₵12 each)</label>
+        <input id="bedsheets" type="number" min="0" max="50" value="0">
+
+        <p>Estimated price: <strong id="total">GH₵0</strong></p>
+        <p>We use your name and phone number only for this order.</p>
+        <button type="submit">Send order</button>
+        <p id="orderMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section id="track">
+      <h2>Track your order</h2>
+      <form id="trackForm">
+        <label for="code">Order code</label>
+        <input id="code" maxlength="6">
+        <button type="submit">Check status</button>
+        <p id="trackMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section id="staff">
+  <h2>Staff orders</h2>
+  <label for="pin">Staff PIN</label>
+  <input id="pin" type="password">
+  <button id="showOrders" type="button">Show orders</button>
+  <p id="staffMessage" role="status"></p>
+  <ul id="orderList"></ul>
+</section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
