@@ -64,7 +64,7 @@ get("showOrders").addEventListener("click", async () => {
   list.textContent = "";
 
   const { data, error } = await db.rpc("staff_orders", { p_pin: pin });
- if (error) return (message.textContent = "Error: " + error.message);
+if (error) return (message.textContent = "Could not load orders. Check your PIN.");
   message.textContent = data.length ? "" : "No orders yet.";
 
   for (const order of data) {
